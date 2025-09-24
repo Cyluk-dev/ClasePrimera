@@ -16,6 +16,16 @@
 .logo {
   height: 40px;
   padding-left: 2em;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: rotate(15deg);
+  cursor: pointer;
+}
+
+.logo:active {
+  transform: scale(0.95);
 }
 
 .menuList {
@@ -26,7 +36,7 @@
   padding: 0;
 }
 
-.repButton {
+.dashboardButton {
   color: var(--primary);
   border: none;
   padding: 0.5rem 1rem;
@@ -38,12 +48,12 @@
   margin-right: 2em;
 }
 
-.repButton:hover {
+.dashboardButton:hover {
   transform: scale(1.1);
   box-shadow: 0 1px 2px #000;
 }
 
-.repButton:active {
+.dashboardButton:active {
   transform: scale(0.85);
 }
 

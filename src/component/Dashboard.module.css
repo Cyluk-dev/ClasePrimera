@@ -1,0 +1,73 @@
+.Dashboard {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: var(--bg-primary);
+    border-radius: 10px;
+    box-shadow: 0 4px 20px #000;
+    margin-top: 80px;
+}
+
+.Header {
+    display:  flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.Avatar {
+ width: 200px;
+ height: 200px;
+ border-radius: 50%;
+ object-fit: cover;
+ margin-left: 2rem;
+}
+
+.Buttons {
+    display: flex;
+    gap: 1rem;
+}
+
+.Btn {
+    background: var(--secondary);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3;
+}
+
+.Btn:hover {
+    background: var(--accent);
+}
+
+.Content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem
+}
+
+.Profile {
+
+}
+
+.Product {
+
+}
+
+.ProductImg {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 10px;
+}
+
+.Name {
+    color: var(--secondary);
+    align-items: center;
+}
+
+.Desc {
+    color: var(--text);
+    align-items: center;
+}
