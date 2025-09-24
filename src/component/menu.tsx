@@ -4,6 +4,7 @@ import styles from './menu.module.css';
 const Menu = () => {
     return (
         <nav className={styles.menu}>
+            <img src='/Logo.svg' alt='Logo de Clase' className={styles.logo} />
             <ul className={styles.menuList}>
                 <li className={styles.menuItem}>
                     <Link to='/' className={styles.menuLink}>Home</Link>
@@ -15,6 +16,7 @@ const Menu = () => {
                     <Link to='/us' className={styles.menuLink}>Us</Link>
                 </li>
             </ul>
+            <button className={styles.repButton}>Rep</button>
         </nav>
     );
 };

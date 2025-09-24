@@ -1,13 +1,21 @@
 .menu {
-  background-color: var(--primary);
+  background-color: #00000075;
   padding: 1rem 0;
-  opacity: 0.7;
   width: 100%;
   margin: 0;
   box-shadow: 0 7px 9px #000;
   position: fixed;
   top: 0;
   z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(7px);
+}
+
+.logo {
+  height: 40px;
+  padding-left: 2em;
 }
 
 .menuList {
@@ -16,7 +24,27 @@
   gap: 3rem;
   margin: 0;
   padding: 0;
-  justify-content: center;
+}
+
+.repButton {
+  color: var(--primary);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 4px #000;
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-right: 2em;
+}
+
+.repButton:hover {
+  transform: scale(1.1);
+  box-shadow: 0 1px 2px #000;
+}
+
+.repButton:active {
+  transform: scale(0.85);
 }
 
 .menuItem {

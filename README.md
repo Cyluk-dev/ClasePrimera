@@ -119,3 +119,4 @@ Definidas en `src/index.css`:
 ## Licencia
 
 Este proyecto es para fines educativos.
+S
