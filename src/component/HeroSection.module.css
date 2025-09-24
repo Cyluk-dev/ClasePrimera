@@ -1,0 +1,16 @@
+.hero {
+    background-image: url(../../public/Wallpaper.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display:  flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.heroContent {
+    max-width: 600px;
+}

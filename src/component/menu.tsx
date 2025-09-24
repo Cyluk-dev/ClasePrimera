@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import styles from './menu.module.css';
 
 const Menu = () => {
@@ -5,13 +6,13 @@ const Menu = () => {
         <nav className={styles.menu}>
             <ul className={styles.menuList}>
                 <li className={styles.menuItem}>
-                    <a href='#Home' className={styles.menuLink}>Home</a>
+                    <Link to='/' className={styles.menuLink}>Home</Link>
                 </li>
                 <li className={styles.menuItem}>
-                    <a href='#Us' className={styles.menuLink}>Us</a>
+                    <Link to='/blog' className={styles.menuLink}>Blog</Link>
                 </li>
                 <li className={styles.menuItem}>
-                    <a href='#Blog' className={styles.menuLink}>Blog</a>
+                    <Link to='/us' className={styles.menuLink}>Us</Link>
                 </li>
             </ul>
         </nav>

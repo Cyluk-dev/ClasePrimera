@@ -1,0 +1,22 @@
+.mediaSection {
+    padding: 2rem;
+    text-align: center;
+    background-color: var(--bg-primary);
+    color: var(--text)
+}
+
+.videoContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fix, minmax(300px, 1fr));
+    gap: 1rem;
+    justify-items: center;
+    margin-top: 1rem;
+}
+
+.video {
+width: 100%;
+max-width: 500px;
+height: auto;
+border-radius: 9px;
+box-shadow: 0 7px 8px #000;
+}
