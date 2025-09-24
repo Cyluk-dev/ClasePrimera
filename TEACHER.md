@@ -152,3 +152,55 @@ export default App;
 Implementa el menú como se muestra arriba. Luego, personalízalo con tus propios estilos o enlaces. Si necesitas agregar funcionalidad (como navegación con React Router), dime y lo explicamos en la próxima lección.
 
 ¡Excelente trabajo creando la estructura! Sigue aprendiendo.
+
+================================================================================================================================================================
+## Lección: Corrigiendo Errores en el Componente Menú
+
+¡Hola! Como tu profesor, veo que estabas intentando implementar el menú, pero había algunos errores comunes que impidieron que funcionara. Vamos a analizar qué hice para corregirlos y por qué, para que aprendas de los errores.
+
+### Errores que encontré en tu código original:
+
+1. **Sintaxis incorrecta en la etiqueta `<ul>`**:
+   - Tenías: `<ul className={styles.menuList` (faltaba el `>` de cierre).
+   - **Por qué es importante**: En JSX, todas las etiquetas deben estar correctamente abiertas y cerradas. Un error de sintaxis impide que el código se compile.
+
+2. **Typo en el nombre de la clase CSS**:
+   - Tenías: `className={styles.menyLink}` (debería ser `menuLink`).
+   - **Por qué es importante**: Los nombres de clases deben coincidir exactamente con los definidos en el CSS. Un typo causa que los estilos no se apliquen.
+
+3. **Llave extra `}` en el JSX**:
+   - Tenías una `}` suelta después de `</ul>`.
+   - **Por qué es importante**: El JSX debe tener una estructura válida. Elementos extra rompen la sintaxis.
+
+4. **Falta de punto y coma después del `return`**:
+   - Tenías `return (...)` sin `;`.
+   - **Por qué es importante**: En JavaScript/TypeScript, aunque no siempre es obligatorio, es una buena práctica para consistencia.
+
+5. **Falta de `export default Menu`**:
+   - No habías exportado el componente.
+   - **Por qué es importante**: Para importar el componente en otros archivos (como `App.tsx`), debe estar exportado.
+
+6. **Falta de importación y renderizado en `App.tsx`**:
+   - No habías importado `Menu` ni añadido `<Menu />` en el JSX.
+   - **Por qué es importante**: Los componentes no aparecen automáticamente; deben ser importados y renderizados explícitamente.
+
+7. **Estilos faltantes en `menu.module.css`**:
+   - El archivo estaba vacío.
+   - **Por qué es importante**: Sin CSS, el menú no tendría apariencia visual.
+
+### Correcciones aplicadas:
+
+- **En `menu.tsx`**: Arreglé la sintaxis, corregí el typo, eliminé la llave extra, agregué el `;` y el `export default`.
+- **En `App.tsx`**: Agregué la importación de `Menu` y lo rendericé con `<Menu />`.
+- **En `menu.module.css`**: Añadí los estilos básicos para que el menú se vea como una barra de navegación horizontal con fondo oscuro y enlaces blancos.
+
+### Lección aprendida:
+
+- Siempre verifica la sintaxis en VS Code (las líneas rojas indican errores).
+- Usa nombres consistentes para clases CSS.
+- Recuerda exportar tus componentes.
+- Importa y renderiza componentes en el lugar correcto.
+- Los estilos son cruciales para la apariencia.
+
+Ahora tu menú debería funcionar perfectamente. ¡Intenta modificarlo tú mismo para practicar! Si tienes más dudas, pregúntame.
+===================================================================================================================================================
