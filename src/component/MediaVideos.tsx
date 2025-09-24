@@ -8,7 +8,7 @@ interface MediaVideosProps {
 const MediaVideos = ({ videos, title = "Mis Videos"}: MediaVideosProps) => {
     return (
         <section>
-            <h2>{title}</h2>
+            <h2 className={styles.title}>{title}</h2>
             <div className={styles.videoContainer}>
                 {videos.map((src, index) => (
                     <video key={index} className={styles.video} controls>

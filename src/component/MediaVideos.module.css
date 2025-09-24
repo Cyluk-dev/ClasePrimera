@@ -2,12 +2,16 @@
     padding: 2rem;
     text-align: center;
     background-color: var(--bg-primary);
-    color: var(--text)
 }
 
+.title {
+    color: var(--text);
+    text-align: center;
+    margin-bottom: 1rem;
+}
 .videoContainer {
     display: grid;
-    grid-template-columns: repeat(auto-fix, minmax(300px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
     justify-items: center;
     margin-top: 1rem;
